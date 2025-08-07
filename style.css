@@ -1,0 +1,35 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+h1{   
+font-weight: 400;
+font-size: bolder;
+    text-align: center;
+    color: rgb(252, 249, 51);
+}
+body{
+    background-color: #051758;
+}
+h1:hover{
+    padding: 0 0 10px 0;
+    box-shadow: 0 0 100px rgb(247, 213, 46);
+transition-duration: 0.25s;
+    border-radius: 10px;
+}
+figure{
+    text-align: center;
+    
+}
+blockquote{
+    font-style: italic;
+    text-shadow: 5px 5px 5px rgb(0, 0, 0);
+
+}
+li{
+  margin-top: 100px;
+}
+abbr{
+    text-align: center;
+    color: aqua;
+}
